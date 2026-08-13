@@ -1,0 +1,25 @@
+# Userspace binaries
+build/
+
+# Device Tree output
+*.dtbo
+
+# Kernel module build output
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.order
+*.symvers
+
+Module.symvers
+modules.order
+
+.tmp_versions/
+
+# Editor files
+*.swp
+*~
+.DS_Store

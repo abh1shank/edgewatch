@@ -1,0 +1,21 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "brcm,bcm2835";
+
+    fragment@0 {
+        target-path = "/";
+
+        __overlay__ {
+            edgewatch {
+                compatible = "abhishank,edgewatch-v1";
+
+                event-gpios = <&gpio 17 0>;
+                selftest-gpios = <&gpio 27 0>;
+
+                status = "okay";
+            };
+        };
+    };
+};
